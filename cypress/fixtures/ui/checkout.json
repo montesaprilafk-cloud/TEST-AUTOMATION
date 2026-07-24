@@ -1,0 +1,23 @@
+{
+  "customer": {
+    "firstName": "April",
+    "lastName": "QA",
+    "postalCode": "1000"
+  },
+  "products": ["Sauce Labs Backpack", "Sauce Labs Bike Light"],
+  "productImages": [
+    {
+      "name": "Sauce Labs Backpack",
+      "dataTest": "inventory-item-sauce-labs-backpack-img",
+      "alt": "Sauce Labs Backpack",
+      "expectedSrc": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg",
+      "unexpectedSrc": "/assets/sl-404-Cq1a9k9X.jpg"
+    },
+    {
+      "name": "Sauce Labs Bike Light",
+      "dataTest": "inventory-item-sauce-labs-bike-light-img",
+      "alt": "Sauce Labs Bike Light",
+      "expectedSrc": "/assets/bike-light-1200x1500-DxcZRFOA.jpg"
+    }
+  ]
+}

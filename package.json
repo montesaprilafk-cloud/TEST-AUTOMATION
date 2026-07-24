@@ -1,0 +1,22 @@
+{
+  "name": "test_automation",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "test:ui": "cypress run --spec \"cypress/e2e/ui/**/*.cy.js\"",
+    "test:api": "cypress run --spec \"cypress/e2e/api/**/*.cy.js\"",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "report:open": "start cypress/reports/index.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Sauce Demo UI + Restful Booker API Cypress suite",
+  "devDependencies": {
+    "cypress": "^15.11.0",
+    "cypress-mochawesome-reporter": "^3.8.4",
+    "dotenv": "^17.3.1"
+  }
+}

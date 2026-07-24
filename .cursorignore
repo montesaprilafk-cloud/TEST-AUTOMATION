@@ -1,0 +1,44 @@
+# Cursor AI — files and folders to ignore
+
+# Cursor will never read, index, or reference anything matching these patterns.
+
+# Dependencies
+
+node_modules/
+
+# Generated reports (large, timestamped, never committed)
+
+cypress/reports/
+reports/
+
+# Test artifacts (large binary files)
+
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# Secrets
+
+.env
+.env.\*
+
+# Generated fixtures (produced by xlsx scripts, may be large)
+
+cypress/fixtures/generated/
+
+# OS noise
+
+.DS_Store
+Thumbs.db
+
+# Keep these accessible (Cursor needs them for context):
+
+# !QA_STANDARD_PROCEDURE.md
+
+# !PROJECT_PROFILE.md
+
+# !PROJECT_PROMPT_TEMPLATE.md
+
+# !CURSOR_AI_CYPRESS_GUIDE.md
+
+# !docs/
